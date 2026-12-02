@@ -88,3 +88,11 @@ if instance_exists(obj_textbox) {
 else {
 	can_move = true
 }
+if instance_exists(obj_cutscene_manager) {
+	can_move = false;
+	visible = false;
+}
+else{
+	can_move = true;
+	visible = true;
+}

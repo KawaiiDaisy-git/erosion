@@ -37,8 +37,25 @@ switch(_text_id) {
 		
 		break;
 		
-
-
+		case "test webra A":
+			scr_textbox_functions("* WHAT DO YOU THIHK YOU'RE DOING???????");
+			break;
+		case "test webra B":
+			scr_textbox_functions("* YOU THINK YOU CAN SIMPLY LEAVE THIS PLACE????????");
+			break;
+		case "test webra C":
+			scr_textbox_functions("* ME AND MY DEPLORABLE LITTLE SCHOOL OF SPIDER MINIONS HAVE BEEN KEEPING A KEEN EYE ON YOU, MS DELILLAH.", "wb");
+			scr_textbox_functions("* AND I HAVE TO SAY, THIS HAS BEEN THE MOST ENTERTAINING YET EMBARASSING FORM OF HIJINKS WE HAVE SEEN YET.", "wb");
+			scr_textbox_functions("* WE WATCHED AS YOU HILARIOUSLY FAILED TO GET THROUGH OUR TRAPS.", "wb");
+			scr_textbox_functions("* EVEN MY HUSBAND THOUGHT IT WAS FUNNY.", "wb");
+			scr_textbox_functions("* hi i'm bob.");
+			break;
+		case "test webra D":
+			scr_textbox_functions("* WE HAVE BOTH DECIDED THAT YOU CAN'T LEAVE THIS PLACE UNTIL YOU BECOME MORE \"LADY-LIKE\", MS MADAMOISEL.", "wb");
+			scr_textbox_functions("* when did I decide that.");
+			scr_textbox_functions("* SHUSHHHHHH", "wb");
+			scr_textbox_functions("* ANYWAYS, GOOD LUCK GETTING THROUGH OUR TRAPS. ME AND MY HUSBAND HAVE OUR OWN PRIVATE MATTERS TO ATTEND TO.", "wb");
+			scr_textbox_functions("* TOODLES!!!!!!!!!", "wb");
 
 }
 

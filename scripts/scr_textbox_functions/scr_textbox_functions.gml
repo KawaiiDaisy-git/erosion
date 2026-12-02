@@ -96,6 +96,9 @@ if argument_count > 1 {
 			speaker_sprite[page_number] = spr_fb_spk;
 			snd[page_number] = txt_snd_fb;
 			break;
+			case "wb":
+			speaker_sprite[page_number] = spr_webra_portrait;
+			break;
 			
 		}
 }

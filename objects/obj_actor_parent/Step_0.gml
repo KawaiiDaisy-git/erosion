@@ -2,18 +2,15 @@
 switch(visual_mode){
 case "walking":
 	if(xspd > 0){
-		sprite_index = spr_playerr
+		sprite_index = up_sprite
 	} else if(xspd < 0){
-		sprite_index = spr_playerl
+		sprite_index = left_sprite
 	}
 		else if(yspd > 0){
-		sprite_index = spr_playerd
+		sprite_index = down_sprite
 	}
 	else if(yspd < 0){
-		sprite_index = spr_playeru
-	}
-	else{
-		sprite_index = spr_playerd;
+		sprite_index = right_sprite
 	}
 
 	if (xspd != 0 or yspd != 0){
