@@ -99,6 +99,13 @@ if argument_count > 1 {
 			break;
 			case "wb":
 			speaker_sprite[page_number] = spr_webra_portrait;
+			snd[page_number] = txt_snd_webra;
+			break;
+			case "bob":
+			speaker_sprite[page_number] = spr_bob_portrait_placeholder;
+			break;
+			case "wb2":
+			snd[page_number] = txt_snd_webra;
 			break;
 			
 		}

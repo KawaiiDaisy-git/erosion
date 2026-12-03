@@ -17,7 +17,7 @@ for (var i = 0; i < op_length; i++)
 	}
 	//change text postion for credits
 	if menu_level = 2 {
-		draw_text_color(x + op_border - 80, y + op_border - 40 + op_space*i, option[menu_level, i], _c, _c, _c, _c,1);
+		draw_text_color(x + op_border - 120, y + op_border - 50 + op_space*i, option[menu_level, i], _c, _c, _c, _c,1);
 }
 
 }

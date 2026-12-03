@@ -58,8 +58,8 @@ last_selected = pos;
 			//credits
 		
 			case 2:
-			width = 170;
-			height = 85;
+			width = 255;
+			height = 100;
 			menu_level = 2;
 			audio_play_sound(mus_menuselect, 1, false);
 			break;
@@ -85,8 +85,13 @@ last_selected = pos;
 			case 3:
 				menu_level = 0;
 				audio_play_sound(mus_menuselect, 1, false);
+		
 			
 			break;
+			
+				case 4:
+				menu_level = 0;
+				audio_play_sound(mus_menuselect, 1, false);
 		}
 				break;
 	

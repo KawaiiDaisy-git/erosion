@@ -19,7 +19,8 @@ option[1, 3] = "Back";
 option[2, 0] = "Game made by KawaiiDaisy"
 option[2, 1] = "Sprites by Starfallen"
 option[2, 2] = "Music by KawaiiDaisy"
-option[2, 3] = "Back"
+option[2, 3] = "Cutscene Programming by DistortedAngela"
+option[2, 4] = "Back"
 
 op_length = 0;
 
